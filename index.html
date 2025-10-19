@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card Component</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <article class="profile-card" data-testid="test-profile-card" role="article" aria-label="User profile card">
+    <header class="card-header">
+      <aside class="aside" aria-label="Avatar and controls section">
+        <figure aria-label="User avatar">
+          <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop" alt="Portrait photo " data-testid="test-user-avatar">
+          <figcaption data-testid="test-avatar-caption">Stephanie — Software Developer</figcaption>
+        </figure>
+
+        <div class="controls" aria-label="Avatar controls">
+          <label for="avatar-url" class="sr-only" data-testid="test-avatar-url-label">Avatar URL</label>
+          <input type="text" id="avatar-url" placeholder="Paste avatar image URL" aria-label="Avatar image URL" data-testid="test-avatar-url-input">
+          <button type="button" id="set-avatar" data-testid="test-avatar-set-button">Set URL</button>
+
+          <label for="avatar-file" data-testid="test-avatar-upload-label">
+            <input type="file" id="avatar-file" accept="image/*" data-testid="test-avatar-file-input">
+            <span data-testid="test-avatar-upload-text">📷 Upload Avatar</span>
+          </label>
+        </div>
+      </aside>
+      <h2 class="user-name" data-testid="test-user-name">Stephanie Ibrahim</h2>
+      <time class="timestamp" data-testid="test-user-time" datetime="">0</time>
+      <div class="muted" aria-label="Location">📍 Lagos, Nigeria</div>
+    </header>
+
+    <div class="card-content">
+      <section class="bio-section" aria-labelledby="bio-heading">
+        <h2 id="bio-heading" class="sr-only">Biography</h2>
+        <p class="bio-text" data-testid="test-user-bio">
+          Full-stack developer and open-source enthusiast with a passion for building 
+          accessible web applications. When not coding, you'll find me 
+          exploring new technologies, experimenting with small ML projects for agriculture, contributing to community projects, or enjoying 
+          a good book.
+        </p>
+      </section>
+
+      <nav aria-label="Social media links">
+        <h2 class="section-title">Connect</h2>
+        <ul class="social-links" data-testid="test-user-social-links">
+          <li class="social-link">
+            <a 
+              href="https://x.com/StephanieI62699"
+              target="_blank" 
+              rel="noopener noreferrer"
+              data-testid="test-user-social-twitter"
+              aria-label="Visit Stephanie's Twitter profile (opens in new tab)"
+            >
+              <span aria-hidden="true">🐦</span>
+              <span>Twitter</span>
+            </a>
+          </li>
+          <li class="social-link">
+            <a 
+              href="https://github.com/Stephanie-ib" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              data-testid="test-user-social-github"
+              aria-label="Visit Stephanie's GitHub profile (opens in new tab)"
+            >
+              <span aria-hidden="true">💻</span>
+              <span>GitHub</span>
+            </a>
+          </li>
+          <li class="social-link">
+            <a 
+              href="https://www.linkedin.com/in/stephanie-ibrahim-715a4b292/"
+              target="_blank" 
+              rel="noopener noreferrer"
+              data-testid="test-user-social-linkedin"
+              aria-label="Visit Stephanie's LinkedIn profile (opens in new tab)"
+            >
+              <span aria-hidden="true">💼</span>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="lists-container">
+        <section aria-labelledby="hobbies-heading">
+          <h2 id="hobbies-heading" class="section-title">Hobbies</h2>
+          <ul class="list" data-testid="test-user-hobbies">
+            <li class="list-item">📚 Reading novels</li>
+            <li class="list-item">🎮 Playing video games</li>
+            <li class="list-item">🌱 Gardening</li>
+            <li class="list-item">🍿 Watching movies & series</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="dislikes-heading">
+          <h2 id="dislikes-heading" class="section-title">Dislikes</h2>
+          <ul class="list" data-testid="test-user-dislikes">
+            <li class="list-item">🐛 Poor eating habits</li>
+            <li class="list-item">⏰ Being late</li>
+            <li class="list-item">🚫 Browser inconsistencies</li>
+            <li class="list-item">🔇 Loud keyboard switches</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </article>
+
+  <script src="./script.js"></script>
+</body>
+</html>
