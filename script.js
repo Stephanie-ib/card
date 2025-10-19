@@ -2,14 +2,13 @@
 const timeEl = document.querySelector('[data-testid="test-user-time"]');
 const avatarImg = document.querySelector('[data-testid="test-user-avatar"]');
 const avatarUrlInput = document.querySelector(
-  '[data-testid="test-avatar-url-input"]'
-);
+  '[data-testid="test-avatar-url-input"]');
+
 const setAvatarBtn = document.querySelector(
-  '[data-testid="test-avatar-set-button"]'
-);
+  '[data-testid="test-avatar-set-button"]');
+
 const avatarFileInput = document.querySelector(
-  '[data-testid="test-avatar-file-input"]'
-);
+  '[data-testid="test-avatar-file-input"]');
 
 // Render timestamp
 function renderTime() {
